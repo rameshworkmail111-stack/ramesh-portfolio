@@ -283,11 +283,11 @@ body{background:radial-gradient(ellipse at 76% 10%,rgba(80,111,201,.13),transpar
 
 /* TEMPORARY HERO SPACING TEST */
 .hero-updated {
-  padding-top: 7 !important;
-  margin-top: 7 !important;
+  padding-top: 8 !important;
+  margin-top: 8 !important;
   align-items: start !important;
 }
 
 .hero-updated .hero-kicker {
-  margin-top: 7 !important;
+  margin-top: 8 !important;
 }
